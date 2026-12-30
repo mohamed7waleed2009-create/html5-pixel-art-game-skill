@@ -8,7 +8,7 @@
 ![HTML5](https://img.shields.io/badge/game-HTML5%20Canvas-orange)
 ![Python](https://img.shields.io/badge/python-3.10%2B-yellow)
 
-[English](#english) · [العربية](#العربية)
+**English** · [العربية](README.ar.md) · [简体中文](README.zh-CN.md)
 
 ![Boss fight](docs/images/boss.png)
 
@@ -113,30 +113,6 @@ python scripts/playtest.py ../my-game/game.html ../my-game/shots
 - Tested in headless Chromium, not yet on real phones.
 - The `tank` enemy and the Arabic menus of this engine are not tested yet.
 - Progress is stored in the player's browser. There is no online leaderboard.
-
----
-
-## العربية
-
-<div dir="rtl">
-
-**حوّل فكرة قصتك إلى لعبة أكشن بيكسل آرت في ملف HTML واحد.**
-
-مهارة `pixel-game-studio` مخصصة لمساعدات الذكاء الاصطناعي اللي تقدر تشغّل كود:
-
-1. **تسألك** عن القصة والبطل والأعداء والزعيم والمراحل.
-2. **تعطيك برومبتات** لتوليد الصور، أو ترسم بالكود.
-3. **تعرض الخطة** وتنتظر موافقتك.
-4. **تبني اللعبة** ويجربها لاعب آلي.
-5. **تعدّل** حسب طلبك: الصعوبة، القفزة المزدوجة، المتجر، الموسيقى وغيرها.
-
-**طريقة الاستخدام:** نزّل المستودع، وسمِّ المجلد `pixel-game-studio`، واضغطه كملف zip، وأضفه في إعدادات المهارات، ثم اكتب:
-
-</div>
-
-```text
-Use the pixel-game-studio skill. I want to make my own game. Talk to me in Arabic.
-```
 
 ---
 
