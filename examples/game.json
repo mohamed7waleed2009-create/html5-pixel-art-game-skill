@@ -1,0 +1,6 @@
+{"title":"Kingdom Guard","lang":"en",
+ "hero":{"weapon":"sword","colors":{"accent":"#d9414e"}},
+ "enemies":{"grunt":{"type":"melee"},"runner":{"type":"fast"},"boss":{"type":"boss","name":"Undead King"}},
+ "levels":[
+  {"name":"Sunset Forest","story":"The dead walk the old road.","fx":"leaf","waves":[[600,["grunt"]],[1300,["grunt","runner"]]]},
+  {"name":"Throne Hall","story":"End his reign.","fx":"ember","w":2200,"waves":[[600,["runner","grunt"]],[1500,["boss"]]]}]}
