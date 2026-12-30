@@ -1,6 +1,8 @@
 ---
 name: pixel-game-studio
 description: Build a complete 2D side-scrolling pixel-art action game (hero, enemies, boss, levels, shop, coins, stars, menus) as one HTML file by interviewing the user, giving image prompts, and assembling the uploaded art. Use when someone wants to make a game like this.
+license: Apache-2.0
+compatibility: Needs code execution with Python 3.10+, Pillow, numpy and scipy (Playwright for the bot test).
 ---
 
 # Pixel Game Studio

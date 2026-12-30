@@ -18,7 +18,7 @@
 
 ## English
 
-`pixel-game-studio` is a skill for AI assistants that can run code. It interviews you, gives you ready image prompts (or draws simple art with code), cuts your sprite sheets, builds the game, and play-tests it with a bot.
+**Pixel Game Studio** ([SKILL.md](SKILL.md)) is a skill for AI assistants that can run code. It interviews you, gives you ready image prompts (or draws simple art with code), cuts your sprite sheets, builds the game, and play-tests it with a bot.
 
 ### Screenshots
 
@@ -51,10 +51,12 @@ The screenshots use AI-generated art made with the prompts in this repo. With no
 5. **Polish:** you play it and ask for changes.
 
 ### Install
-Download this repository (**Code → Download ZIP**) and extract it.
+**Claude Code**
+```bash
+git clone https://github.com/mohamed7waleed2009-create/html5-pixel-art-game-skill ~/.claude/skills/pixel-game-studio
+```
 
-- **Claude app:** zip the `pixel-game-studio` folder by itself and upload it in the Skills settings (availability depends on your plan and organization).
-- **Claude Code:** copy `pixel-game-studio` into `~/.claude/skills/`.
+**Claude app:** use **Code → Download ZIP**, extract it, rename the folder to `pixel-game-studio`, zip that folder, and upload it in the Skills settings (availability depends on your plan and organization).
 
 Then say:
 
@@ -66,19 +68,19 @@ Use the pixel-game-studio skill. I want to make my own game.
 Run from the repository root:
 
 ```bash
-pip install pillow numpy scipy
-mkdir -p my-game/art
-cp examples/game.json my-game/
-python pixel-game-studio/scripts/build.py my-game
+pip install -r requirements.txt
+mkdir -p ../my-game/art
+cp examples/game.json ../my-game/
+python scripts/build.py ../my-game
 ```
 
-Open `my-game/game.html`. Put your images in `my-game/art/` (`hero.png`, `grunt.png`, `boss.png`, `bg_sheet.png`, `ui_kit.png`, `icons.png`) and build again. Prompts: [prompts.md](pixel-game-studio/references/prompts.md).
+Open `../my-game/game.html`. Put your images in `../my-game/art/` (`hero.png`, `grunt.png`, `boss.png`, `bg_sheet.png`, `ui_kit.png`, `icons.png`) and build again. Prompts: [prompts.md](references/prompts.md).
 
 Optional bot test:
 
 ```bash
 pip install playwright && playwright install chromium
-python pixel-game-studio/scripts/playtest.py my-game/game.html my-game/shots
+python scripts/playtest.py ../my-game/game.html ../my-game/shots
 ```
 
 ### Controls
@@ -92,15 +94,18 @@ python pixel-game-studio/scripts/playtest.py my-game/game.html my-game/shots
 
 ### Project structure
 ```text
-pixel-game-studio/
+.
 ├── SKILL.md              instructions the assistant follows
 ├── assets/engine.html    game engine
 ├── references/prompts.md image prompts
-└── scripts/
-    ├── build.py          assembles the game
-    ├── cut.py            cuts sprite sheets and removes the background
-    ├── placeholders.py   code-drawn art
-    └── playtest.py       bot tester
+├── scripts/
+│   ├── build.py          assembles the game
+│   ├── cut.py            cuts sprite sheets and removes the background
+│   ├── placeholders.py   code-drawn art
+│   └── playtest.py       bot tester
+├── examples/game.json    sample game config
+├── docs/images/          README screenshots
+└── requirements.txt
 ```
 
 ### Limits
@@ -125,7 +130,7 @@ pixel-game-studio/
 4. **تبني اللعبة** ويجربها لاعب آلي.
 5. **تعدّل** حسب طلبك: الصعوبة، القفزة المزدوجة، المتجر، الموسيقى وغيرها.
 
-**طريقة الاستخدام:** نزّل المستودع، واضغط مجلد `pixel-game-studio` كملف zip، وأضفه في إعدادات المهارات، ثم اكتب:
+**طريقة الاستخدام:** نزّل المستودع، وسمِّ المجلد `pixel-game-studio`، واضغطه كملف zip، وأضفه في إعدادات المهارات، ثم اكتب:
 
 </div>
 
