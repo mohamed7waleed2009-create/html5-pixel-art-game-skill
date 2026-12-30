@@ -4,6 +4,8 @@
 
 [English](README.md) · [العربية](README.ar.md) · **简体中文**
 
+## [▶ 在线试玩](https://mohamed7waleed2009-create.github.io/html5-pixel-art-game-skill/play/)
+
 ![Boss 战](docs/images/boss.png)
 
 </div>

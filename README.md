@@ -10,6 +10,8 @@
 
 **English** · [العربية](README.ar.md) · [简体中文](README.zh-CN.md)
 
+## [▶ Play the demo](https://mohamed7waleed2009-create.github.io/html5-pixel-art-game-skill/play/)
+
 ![Boss fight](docs/images/boss.png)
 
 </div>

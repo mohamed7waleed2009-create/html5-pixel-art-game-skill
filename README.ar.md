@@ -4,6 +4,8 @@
 
 [English](README.md) · **العربية** · [简体中文](README.zh-CN.md)
 
+## [▶ العب النسخة التجريبية](https://mohamed7waleed2009-create.github.io/html5-pixel-art-game-skill/play/)
+
 ![معركة الزعيم](docs/images/boss.png)
 
 </div>
